@@ -44,7 +44,7 @@ A Docker-based development environment for a **Laravel 12** application, running
 ## 2. Project Structure
 
 ```
-laravel_docker_apache/            <- project root
+laravel_apache_docker/            <- project root
 ├── app/
 ├── bootstrap/
 ├── config/
@@ -139,8 +139,8 @@ Use this if the project already exists in a repository and you just want to run 
 
 ```bash
 # 1. Clone the repository
-git clone <your-repository-url> laravel_docker_apache
-cd laravel_docker_apache
+git clone <your-repository-url> laravel_apache_docker
+cd laravel_apache_docker
 
 # 2. Create the environment file
 cp .env.example .env
@@ -193,8 +193,8 @@ This is how the project was originally created. Follow it to recreate the enviro
 ### Step 1: Create the root folder
 
 ```bash
-mkdir laravel_docker_apache
-cd laravel_docker_apache
+mkdir laravel_apache_docker
+cd laravel_apache_docker
 ```
 
 ### Step 2: Create the Docker files
